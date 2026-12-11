@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> OBMC LP </title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+	<style>
+
+		body{
+			background-image: url('OBMCWebsite.png');
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			background-size: cover;
+			background-color: #8088a8;
+			background-blend-mode: overlay;
+			background-position: center;
+			font-family: "Lucida Sans", sans-serif;
+		}
+
+		p{
+			line-height: 1.5;
+			font-size: 20px;
+		}
+
+		.obmcprimary{
+			color: #377889;
+		}
+
+		.obmcsecondary{
+			color: #39A4A6;
+		}
+		.navbar {
+			border-bottom: 3px solid #1b365d;
+		}
+
+		.navbar-brand {
+			color: #1b365d !important;
+			font-weight: bold;
+		}
+
+		.nav-link {
+			color: #1b365d !important;
+		}
+
+		.page-section {
+			display: none;
+		}
+
+		.page-section.active {
+			display: block;
+		}
+
+		.logo{
+			width: 50px;
+			height: 50px;
+		}
+
+		.active{
+			color: #377889;
+		}
+		.homepagebox1{
+			padding: 10px;
+			border:5px;
+			margin: 10px;
+			border-radius: 5px;
+			text-align: center;
+		}
+
+		.twodiv{
+			background-color: rgba(255, 255, 255, 1);
+		}
+
+		.banner{
+			margin: 50px;
+			margin-top: 50px;
+			padding: 10px;
+			border:5px;
+			border-radius: 250px;
+			background-color: #F9C04F;
+		}
+
+		.bannerimage{
+			width: 500px;
+			height: 500px;
+		}
+		.description{
+			background-color: rgba(255, 255, 255, 0.9);
+			margin: 50px;
+			padding: 10px;
+			border:5px;
+			border-radius: 5px;
+			text-align: center;
+		}
+
+		.stripe{
+			background-color-
+		}
+		.homepagebox2{
+			text-align: center;
+			background-color: rgba(255, 255, 255, 0.9);
+		}
+
+		.campusimage{
+			width:250px;
+			height:125px;
+		}
+
+		.text{
+			color: #146074;
+		}
+
+		.programs {
+            text-align: center;
+        }
+
+        .program {
+            display: inline-block;
+            margin: 5px;
+        }
+
+        .athenaimage{
+            width: 310px;
+            height: 215px;
+            border-radius: 15px;
+        }
+
+        .athenaparagraph{
+            text-align: center;
+            font-size: 14px;
+        }
+
+		input[type=text], select, textarea {
+	 	 width: 100%;
+		  padding: 12px;
+		  border: 1px solid #ccc;
+		  border-radius: 4px;
+		  box-sizing: border-box;
+		  margin-top: 6px;
+	 	 margin-bottom: 16px;
+		  resize: vertical;
+		}
+
+
+
+
+		input[type=submit] {
+		  background-color: #39A4A6;
+		  color: white;
+		  padding: 12px 20px;
+		  border: none;
+		  border-radius: 4px;
+	 	 cursor: pointer;
+		}
+
+
+
+
+		input[type=submit]:hover {
+		  background-color: #377889;
+		}
+
+
+
+
+		.adamcontainer {
+			text-align: left;
+		}
+	</style>
+
+</head>
+<body>
+<!-- Andy and Andre's Section -->
+<div class="navigation">
+	<nav class="navbar bg-body-tertiary navbar-expand-lg">
+		<div class="container-fluid">
+			<a class="navbar-brand" href="#home" onclick="showPage('home')">
+				<img src="OBMCLogo.png" class="img-fluid d-inline-block logo" alt="Logo"> <span class="obmcprimary"> OBMC </span> </a>
+
+			<ul class="navbar-nav ms-auto my-auto">
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text" href="#home" onclick="showPage('home')"> Home</a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text" href="#courses" onclick="showPage('courses')"> Courses Offered</a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text" href="#enroll" onclick="showPage('enroll')"> Enroll Now </a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text" href="#contact" onclick="showPage('contact')"> Contact Us</a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text" href="#members" onclick="showPage('members')"> About the Group Members</a>
+				</li>
+			</ul>
+		</div>
+	</nav>
+</div>
+
+<br>
+<!-- Andy and Andre's Section -->
+<div id="home" class="page-section active">
+<div class="row homepagebox1">
+	<img class="bannerimage banner twodiv shadow" src="banner.png" style="margin: auto; display: flex; align-items: center;">
+
+	<div class="description twodiv col shadow">
+		<h1 class="obmcprimary"> O.B. Montessori Center </h1>
+		<img src="stripes.png">
+		<br>
+		<br>
+		<h3 class="obmcsecondary"> Educating Future Leaders </h3>
+
+		<p class="text"> Welcome to OBMC! At Operation Brotherhood Montessori Center, students learn using the Montessori method to become independent, confident, and responsible learners.
+		<br><br>
+
+		We are a progressive, co-educational school, teaching from Pre-K to Grade 12, an enriching alternative to international schools.
+
+		<br><br>
+
+		Our mission is to guide students into self-developing and active members of society who are empowered to succeed and change the world.
+
+		<br><br>
+
+		Feel free to look through our website for the experience we can provide for your child!
+
+		</p>
+	</div>
+</div>
+
+<div class="description shadow">
+
+	<h2 class="obmcprimary"> About Us </h2>
+	<br>
+	<p class="text"> 
+		OBMC offers education from Casa to Senior High School across its campuses in Greenhills, Sta. Ana, Las Piñas, Fairview, and Angeles. 
+	<br> 
+	Students work hands-on in prepared classrooms and build strong study habits, creativity, and leadership skills. 
+	<br> 
+	</p>
+</div>
+
+<img src="stripes.png" class="description" style="margin: auto; display: flex; align-items: center;">
+
+<div class="description shadow">
+<table class="table table-bordered">
+	<br>
+	<h2 class="obmcprimary"> Our Campuses </h2>
+	<br>
+	<p class="text"> Our campuses give your child a clear view into the nurturing Montessori environment for their learning, creativity, and development.<br> <br> Visit our facilities to see what we can offer! </p>
+	<br>
+	<tr>
+		<th>
+			<h4 class="text"> Angeles </h4>
+			<img class="campusimage" src="angeles.png">
+		</th>
+
+		<th>
+			<h4 class="text"> Fairview </h4>
+			<img class="campusimage" src="fairview.png">
+		</th>
+
+		<th>
+			<h4 class="text"> Greenhills </h4>
+			<img class="campusimage" src="greenhills.png">
+		</th>
+
+		<th>
+			<h4 class="text"> Las Piñas </h4>
+			<img class="campusimage" src="laspinas.png">
+		</th>
+
+		<th>
+			<h4 class="text"> Sta. Ana </h4>
+			<img class="campusimage" src="staana.png">
+		</th>
+	</tr>
+</table>
+</div>
+</div>
+
+
+<!-- Athena and Andy's Section -->
+<div id="courses" class="page-section">
+
+
+    <div class="description shadow">
+	    <div class="programs">
+
+	    <h1 class="obmcprimary">Programs</h1>
+
+        <div class="program">
+            <img class="athenaimage" src="casa.png">
+            <p class="athenaparagraph text">Casa (Ages 3–5)</p>
+    	</div>
+
+		<div class="program">
+            <img class="athenaimage" src="primary.png">
+            <p class="athenaparagraph text">Primary Grade School (Ages 6–8)</p>
+    	</div>
+
+        <div class="program">
+            <img class="athenaimage" src="intermediate.png">
+            <p class="athenaparagraph text">Intermediate Grade School (Ages 9–12)</p>
+        </div>
+
+       <br>
+
+    	<div class="program">
+  	       <img class="athenaimage"src="junior_high.png">
+           <p class="athenaparagraph text">Junior High School (Ages 13–16)</p>
+        </div>
+
+ 	    <div class="program">
+  	         <img class="athenaimage" src="senior_high.png">
+           <p class="athenaparagraph text">Senior High School (Ages 17–18)</p>
+  	    </div>
+
+  		</div>
+	</div>
+
+<img src="stripes.png" class="description" style="margin: auto; display: flex; align-items: center;">
+
+	<div class="description">
+
+		<h2 class="obmcprimary">Programs Table</h2>
+
+		<table class="table table-bordered mt-3">
+
+			<tr>
+				<th><p class="text"> Level </p></th>
+				<th><p class="text"> Grades </p></th>
+				<th><p class="text"> Focus </p></th>
+			</tr>
+			<tr>
+				<td><p class="text"> Casa </p></td>
+				<td><p class="text"> Pre-School (Ages 3 - 5) </p></td>
+				<td><p class="text"> Sensory & Practical Life </p></td>
+			</tr>
+			<tr>
+				<td><p class="text"> Grade School </p></td>
+				<td><p class="text"> Grades 1 - 6 </p></td>
+				<td><p class="text"> Foundational Academics </p></td>
+			</tr>
+			<tr>
+				<td><p class="text"> Junior High School </p></td>
+				<td><p class="text">Grades 7 - 10 </p></td>
+				<td><p class="text"> Critical Thinking & Inquiry </p></td>
+			</tr>
+			<tr>
+				<td><p class="text"> Senior High School </p></td>
+				<td><p class="text"> Grades 11 - 12 </p></td>
+				<td><p class="text"> Academic Strands & College Prep </p></td>
+			</tr>
+		</table>
+	</div>
+</div>
+
+<!-- Adam and Andre's Section -->
+
+<div id="enroll" class="page-section">
+
+
+<div class="row">
+	<div class="col">
+
+		<div class="description">
+			<h2 class="obmcprimary"> Schedule </h2>				
+
+		<table class="table table-bordered table-striped">
+			<tr class="table-info">
+				<th><p class="text"> Days </p></th>
+				<th><p class="text"> In-Office hours </p></th>
+			</tr>
+			<tr>
+				<td><p class="text">Monday </p></td>
+				<td><p class="text"> 7:00AM-2:00PM </p></td>
+			</tr>
+
+			<tr>
+				<td><p class="text"> Tuesday </p></td>
+				<td><p class="text"> 7:00AM-3:00PM </p></td>
+			</tr>
+			<tr>
+				<td><p class="text"> Wednesday </p></td>
+				<td><p class="text"> 8:00AM-3:00PM </p></td>
+			</tr>
+			<tr>
+				<td><p class="text"> Thursday </p></td>
+				<td><p class="text"> 7:30AM-2:30PM </p></td>
+			</tr>
+			<tr>
+				<td><p class="text"> Friday </p></td>
+				<td><p class="text">7:00-2:00 </p></td>
+			</tr>
+		</table>
+		</div>
+
+		<img src="stripes.png" class="description" style="margin: auto; display: flex; align-items: center;">
+
+		<div class="description">
+			<h2 class="obmcprimary"> Information </h2>
+
+		<table class="table table-bordered table-striped">
+			<tr>
+				<th><p class="text"> Contact Us </p></th>
+			</tr>
+
+			<tr>
+				<td><p class="text"> Phone: +63 2 8722 9720 to 26 </p></td>
+			</tr>
+
+			<tr>
+				<td><p class="text"> Email: info@obmontessori.edu.ph </p></td>
+			</tr>
+
+		</table>
+		</div>
+
+		</div>
+
+		<div class="col">
+		<div class="description">
+			<h2 class="obmcprimary"> Information </h2>				
+
+			<table class="table table-bordered table-striped">
+				<tr class="table-info">
+					<th class="text">Contact Us</th>
+				</tr>
+
+				<tr>
+					<td class="text"> Phone: +63 2 8722 9720 to 26 </td>
+				</tr>
+
+				<tr>
+					<td class="text"> Email: info@obmontessori.edu.ph </td>
+				</tr>
+
+			</table>
+
+			<h2 class="obmcprimary"> Contact Us </h2>				
+
+			<div class="form description">
+				<form>
+					<label for="name"> Full Name: </label> <br>
+					<input type="text" id="name" name="Name" placeholder="Enter your full name."> <br>
+					<br>
+					<label for="name"> Email: </label> <br>
+					<input type="text" id="email" name="Email" placeholder="Enter your email."> <br>
+					<br>
+					<label for="name"> Topic: </label> <br>
+					<input type="text" id="subject" name="Subject" placeholder="What is your topic?"> <br>
+					<br>
+					<label for="message"> Message: </label> <br>
+					<textarea id="message" rows="4" cols="50" placeholder="Type your message here."></textarea> <br>
+					<br>
+					<input type="submit" value="Submit">
+				</form>
+			</div>
+		</div>
+		</div>
+	</div>
+
+</div>
+
+</div>
+
+<div id="contact" class="page-section">
+
+	<div class="adamcontainer description shadow">
+	<h3 class="obmcprimary">OBMC Contact-Form</h3>
+
+
+
+
+	  <form action="/action_page.php">
+ 	   <label for="fname" class="text">First Name</label>
+ 	   <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+
+
+
+	    <label for="lname" class="text">Last Name</label>
+ 	   <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+
+
+
+  	  <label for="campus" class="text">Campus</label>
+ 	   <select id="campus" name="campus">
+  	    <option value="Greenhills">Greenhills</option>
+  	    <option value="Sta. Ana">Sta. Ana</option>
+ 	    <option value="Angeles">Angeles</option>
+ 	    <option value="Fairview">Fairview</option>
+  	    <option value="Las Pinas">Las Pinas</option>
+ 	   </select>
+
+
+	<img src="stripes.png" style="margin: auto; display: flex; align-items: center;">
+
+
+  	  <label for="subject" class="text">Subject</label>
+   	 <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+
+
+
+  	  <input type="submit" value="Submit">
+ 	 </form>
+	</div>
+
+</div>
+
+</div>
+
+<!-- Andy's Section -->
+
+<div id="members" class="page-section">
+	<div class="shadow description">
+	<h1 class="obmcprimary">About the Group Members</h1>
+
+	<div class="row mt-4">
+
+	<div class="col mb-3">
+		<div class="shadow text-center text p-3">
+			<h2>Adam</h2>
+			<p>Worked on Contact Us and Enroll Now.</p>
+		</div>
+	</div>
+
+	<div class="col mb-3">
+		<div class="shadow text-center text p-3">
+			<h2>Andre</h2>
+			<p>Worked on the Home Page, Navigation Bar, Enroll Now, and Styling.</p>
+		</div>
+	</div>
+
+	</div>
+
+<img src="stripes.png" style="margin: auto; display: flex; align-items: center;">
+
+	<div class="row mt-4">
+
+	<div class="col mb-3">
+		<div class="shadow text-center text p-1">
+			<h2>Andrea</h2>
+			<p>Worked on the Home Page, Navigation bar, Courses Offered, About the Group Members, and Styling</p>
+		</div>
+	</div>
+
+	<div class="col mb-3">
+		<div class="shadow text-center text p-3">
+			<h2>Athena</h2>
+			<p>Worked on the Courses Offered and Styling.</p>
+		</div>
+	</div>
+
+	</div>
+
+</div>
+
+</div>
+
+<footer class="container mt-4 mb-4">
+<div class="description shadow">
+<small class="text">O.B. Montessori Center | ICT 9 Second Quarter Project</small>
+</div>
+</footer>
+
+
+<script>
+function showPage(pageId) {
+  var pages = document.getElementsByClassName("page-section");
+  for (var i = 0; i < pages.length; i++) {
+    pages[i].classList.remove("active");
+  }
+  document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
